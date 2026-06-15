@@ -1,0 +1,6 @@
+# Keep the directory structure but ignore system files
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.env
